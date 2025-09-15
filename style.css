@@ -1,0 +1,27 @@
+
+
+.trio{
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+    gap: 10px;
+}
+
+.raz{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(75, 186, 211);
+
+}
+.dva{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(0, 0, 0);
+
+}
+.tri{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(211, 238, 5);
+
+}
